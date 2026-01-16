@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+} 
+
+html, body {
+  height: 100%;
+  background: #58d1b9;
+background: linear-gradient(90deg, rgba(88, 209, 185, 1) 0%, rgba(146, 212, 199, 1) 50%, rgba(146, 212, 199, 1) 100%);
+  
+  
+}
+
+.contenedor {
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    
+}
+
+.contenedor1{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+
+    
+
+
+
+.contenedor1 > .input {
+    width: 200px;
+    height: 20px;
+    text-align: center;
+
+}
+
+.contenido {
+    text-align: center;
+    background-color: aqua;
+    border: 2px solid rgba(160, 163, 163, 0.651);
+    margin: 10px;
+    width: auto;
+    height: auto;
+    box-sizing: border-box;
+    overflow: auto;
+    border-radius: 10px;
+    box-shadow: 
+    0px 2px 4px rgba(0, 0, 0, 0.5),  /* Sombra corta y sutil, muy cerca */
+    0px 8px 16px rgba(0, 0, 0, 0.5);  /* Sombra más larga y difusa, más lejos */
+}
+
+h1 {
+    text-align: center;
+}
+
+h2{
+    padding: 10px;
+}
+
+p {
+    margin: 10px;
+}
+
+.detalle {
+    box-sizing: border-box;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    background: #58d1b9;
+    background: linear-gradient(90deg, rgba(88, 209, 185, 1) 0%, rgba(146, 212, 199, 1) 50%, rgba(146, 212, 199, 1) 100%);
+    
+  
+}
+
+    
+
+
+.detalle{
+    background-color: rgb(163, 250, 250);
+    height: 100vh;
+    
+    
+    
+}
+
+.img {
+    width: 500px;
+    height: 500px;
+    border: 4px solid rgba(21, 241, 241, 0.247);
+    border-radius: 10px;
+    box-shadow: 
+    0px 2px 16px rgba(0, 0, 0, 0.2),  /* Sombra corta y sutil, muy cerca */
+    0px 8px 16px rgba(0, 0, 0, 0.2);  /* Sombra más larga y difusa, más lejos */
+}
+
+.img1 {
+    box-shadow: 
+    0px 2px 16px rgba(0, 0, 0, 0.2),  /* Sombra corta y sutil, muy cerca */
+    0px 8px 16px rgba(0, 0, 0, 0.2);  /* Sombra más larga y difusa, más lejos */
+}
+
+
+.input {
+    border: 2px solid rgb(78, 77, 77);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+
+.bnt {
+    margin-bottom: 10px;
+    width: 110px;
+    min-height: 30px;
+    box-shadow: 
+    0px 2px 4px rgba(0, 0, 0, 0.1),  /* Sombra corta y sutil, muy cerca */
+    0px 8px 16px rgba(0, 0, 0, 0.2);  /* Sombra más larga y difusa, más lejos */
+  
+}
+
+.bnt1 {
+    margin-bottom: 10px;
+    width: 250px;
+    min-height: 30px;
+    box-shadow: 
+    0px 2px 4px rgba(0, 0, 0, 0.1),  /* Sombra corta y sutil, muy cerca */
+    0px 8px 16px rgba(0, 0, 0, 0.2);  /* Sombra más larga y difusa, más lejos */
+}
+
+.h1{
+    padding: 20px;
+
+}
